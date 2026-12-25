@@ -524,3 +524,34 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.93);backdrop-filter:blur(8px)}
 .hero-frame{inset:calc(var(--hdr) + 6px) clamp(12px,2vw,26px) clamp(12px,2vw,26px)}
 .brand{position:relative;z-index:3}
 @media (max-width:700px){.hero-eyebrow i{display:none}.hero-eyebrow{flex-direction:column;gap:4px}}
+
+
+/* ---- Locations: Toronto HQ + Melbourne branch (homepage) ---- */
+.locations{padding-top:clamp(40px,5vw,70px)}
+.loc-lede{max-width:640px;margin:18px auto 0;color:var(--muted);font-size:1.02rem;line-height:1.7}
+.loc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;max-width:880px;margin:44px auto 0}
+.loc-card{position:relative;text-align:center;padding:40px 28px 36px;border:1px solid transparent;border-radius:var(--radius);background:linear-gradient(180deg,var(--surface),var(--bg-2)) padding-box,linear-gradient(140deg,rgba(252,207,140,.55),rgba(245,171,73,.1) 40%,rgba(245,171,73,.3)) border-box;box-shadow:0 30px 60px -36px rgba(0,0,0,.95)}
+.loc-card>svg{width:38px;height:38px;color:var(--gold-2);margin:0 auto 16px;display:block}
+.loc-kicker{font-family:var(--font-cond);font-weight:600;font-size:.95rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-2);margin:0 0 10px}
+.loc-card h3{font-family:var(--font-display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1;color:var(--text);margin:0 0 8px}
+.loc-place{margin:0;color:var(--muted);font-size:.98rem;letter-spacing:.04em}
+@media (max-width:640px){.loc-grid{grid-template-columns:1fr;gap:18px;margin-top:34px}.loc-card{padding:32px 22px 30px}}
+
+/* ---- Our Brand Partners (homepage, white band above footer) ---- */
+.partners{position:relative;background:#ffffff;color:#111111;padding:clamp(64px,8vw,110px) 0 clamp(64px,8vw,104px);border-top:3px solid #c9963f;border-bottom:1px solid rgba(201,150,63,.6)}
+.partners::before{content:"";position:absolute;top:3px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#f5ab49 30%,#fccf8c 50%,#f5ab49 70%,transparent)}
+.partners-title{margin:0;font-family:var(--font-cond);font-weight:800;font-size:clamp(2.1rem,4.2vw,3.2rem);line-height:1.05;letter-spacing:.06em;text-transform:uppercase;color:#000000;text-align:center}
+.partners-rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 0}
+.partners-rule::before,.partners-rule::after{content:"";width:clamp(48px,9vw,96px);height:1px;background:linear-gradient(90deg,transparent,#c9963f)}
+.partners-rule::after{background:linear-gradient(270deg,transparent,#c9963f)}
+.partners-rule i{width:7px;height:7px;background:#c9963f;transform:rotate(45deg)}
+.partners-sub{max-width:620px;margin:18px auto 0;color:#3a3a3a;font-size:clamp(.98rem,1.3vw,1.08rem);line-height:1.7;text-align:center}
+.partners-grid{list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.partner-tile{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:16px;background:#ffffff;border:1px solid rgba(201,150,63,.55);border-radius:6px;box-shadow:0 14px 30px -22px rgba(0,0,0,.45);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s}
+.partner-tile:hover{transform:translateY(-4px);border-color:#c9963f;box-shadow:0 22px 40px -22px rgba(0,0,0,.5)}
+.partner-tile img{display:block;width:100%;height:100%;object-fit:contain}
+.partner-tile.dark{padding:0;background:#000000;border-color:#1a1a1a}
+.partner-tile.dark img{object-fit:contain}
+.partner-tile.dark:nth-child(5){background:#181e2a;border-color:#181e2a}
+@media (max-width:1100px){.partners-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media (max-width:640px){.partners-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.partner-tile{padding:12px}.partner-tile.dark{padding:0}}
